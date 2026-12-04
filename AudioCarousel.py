@@ -338,7 +338,7 @@ class MainWindow(QtWidgets.QDialog):
 	def __init__(self):
 		super(MainWindow, self).__init__()
 		self.COVER_SIZE = 150
-		uic.loadUi('MusicPlayerJB.ui', self)
+		uic.loadUi('AudioCarousel.ui', self)
 #?		self.setFixedSize(1400,810)
 		self.label_cover.setFixedSize(self.COVER_SIZE, self.COVER_SIZE)
 		
