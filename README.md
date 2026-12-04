@@ -1,4 +1,4 @@
-# My Music Player
+# AudioCarousel Music Player
 
 ## General Description
 This project is just another mp3/mp4 player with some features I did not find elsewhere (see "Features" below). It was mainly a project to learn a bit how to use PyQT/PySide.
@@ -27,12 +27,12 @@ Follow these steps to set up the environment and run the application locally:
 2.  **Install the required dependencies:**
     Make sure you have `pip` installed, then run:
     ```bash
-    pip install PyQT5 mutagen`
+    pip install PyQT5 mutagen
     ```
 
 3.  **Run the script:**
     ```bash
-    python MusicPlayerJB.py
+    python AudioCarousel.py
     ```
 
 ---
